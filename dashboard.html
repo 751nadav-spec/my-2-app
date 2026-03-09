@@ -1,0 +1,283 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="he">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>סוויטה | אזור אישי</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a77d52",
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#12100e",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        .glass {
+            background: rgba(40, 36, 33, 0.4);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(167, 125, 82, 0.1);
+        }
+
+        .progress-ring__circle {
+            transition: stroke-dashoffset 0.35s;
+            transform: rotate(-90deg);
+            transform-origin: 50% 50%;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark font-display text-slate-900 dark:text-slate-100 antialiased">
+    <div class="flex min-h-screen">
+        <!-- Sidebar Navigation -->
+        <aside class="w-72 bg-background-dark/80 border-l border-primary/10 flex flex-col sticky top-0 h-screen p-6">
+            <a href="index.html" class="flex items-center gap-4 mb-10 hover:opacity-80 transition-opacity">
+                <div class="size-12 rounded-full border-2 border-primary p-0.5">
+                    <div class="w-full h-full rounded-full bg-cover bg-center"
+                        data-alt="Portrait of a well-groomed gentleman"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuD5hL_Q7PygMAwLDE2OC3HFETSeRSY9iC4Rdv82wOA3eIvbgrBWnFkUt6AP95ZTxfg5G8-2vj-i-bBeILi3nm-jDcGiyFxfbtiAurzy0RXH1HDoaWISsaOOjCloL2leVZp_wBSmSZWFVVUCpkp37FGIas8ISkYgaK3I-MqKIAoYV6neJbmQLI41lkA5zX45vX13Uz20jh77p4iBZi93jqiidLL62zeBD1__azNxCyWloNWOnACdhD6Kqv2ip6tOCBK3gQlFSml1lbk')">
+                    </div>
+                </div>
+                <div class="flex flex-col">
+                    <h2 class="text-slate-100 font-bold text-lg leading-tight">The Gentleman’s Suite</h2>
+                    <span class="text-primary text-xs font-semibold uppercase tracking-wider">חבר מועדון VIP</span>
+                </div>
+            </a>
+            <nav class="flex-1 flex flex-col gap-2">
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl bg-primary/10 text-primary border border-primary/20"
+                    href="#">
+                    <span class="material-symbols-outlined">dashboard</span>
+                    <span class="font-medium">לוח בקרה</span>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 text-slate-400 hover:text-slate-100 transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined">history</span>
+                    <span class="font-medium">היסטוריית הזמנות</span>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 text-slate-400 hover:text-slate-100 transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined">favorite</span>
+                    <span class="font-medium">פריטים שמורים</span>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 text-slate-400 hover:text-slate-100 transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined">location_on</span>
+                    <span class="font-medium">כתובות למשלוח</span>
+                </a>
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-primary/5 text-slate-400 hover:text-slate-100 transition-all"
+                    href="#">
+                    <span class="material-symbols-outlined">military_tech</span>
+                    <span class="font-medium">נקודות מועדון</span>
+                </a>
+            </nav>
+            <div class="mt-auto pt-6 border-t border-primary/10">
+                <a class="flex items-center gap-3 px-4 py-3 rounded-xl hover:bg-red-500/10 text-slate-400 hover:text-red-400 transition-all"
+                    href="login.html">
+                    <span class="material-symbols-outlined">logout</span>
+                    <span class="font-medium">התנתקות</span>
+                </a>
+            </div>
+        </aside>
+        <!-- Main Content Area -->
+        <main class="flex-1 p-10 overflow-y-auto">
+            <header class="flex justify-between items-end mb-10">
+                <div>
+                    <h1 class="text-4xl font-extrabold text-slate-100 mb-2">שלום, יונתן</h1>
+                    <p class="text-slate-400">ברוך הבא למתחם האקסקלוסיבי שלך. צבור נקודות להטבות נוספות.</p>
+                </div>
+                <div class="flex gap-4">
+                    <button class="glass p-3 rounded-xl text-slate-100 hover:bg-primary/20 transition-all">
+                        <span class="material-symbols-outlined">notifications</span>
+                    </button>
+                    <a href="index.html"
+                        class="bg-primary text-background-dark font-bold px-6 py-3 rounded-xl hover:brightness-110 transition-all flex items-center gap-2">
+                        <span class="material-symbols-outlined">shopping_cart</span>
+                        הזמנה חדשה
+                    </a>
+                </div>
+            </header>
+            <!-- Stats Grid -->
+            <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 mb-12">
+                <!-- Loyalty Progress Ring Card -->
+                <div
+                    class="glass p-8 rounded-xl flex flex-col items-center justify-center relative overflow-hidden group">
+                    <div
+                        class="absolute -right-10 -top-10 w-40 h-40 bg-primary/10 rounded-full blur-3xl group-hover:bg-primary/20 transition-all">
+                    </div>
+                    <h3 class="text-lg font-bold text-slate-100 mb-6">נקודות מועדון</h3>
+                    <div class="relative flex items-center justify-center">
+                        <svg class="size-48">
+                            <circle class="text-slate-800" cx="96" cy="96" fill="transparent" r="80"
+                                stroke="currentColor" stroke-width="8"></circle>
+                            <circle class="text-primary progress-ring__circle" cx="96" cy="96" fill="transparent" r="80"
+                                stroke="currentColor" stroke-dasharray="502.65" stroke-dashoffset="125.66"
+                                stroke-linecap="round" stroke-width="8"></circle>
+                        </svg>
+                        <div class="absolute inset-0 flex flex-col items-center justify-center">
+                            <span class="text-4xl font-black text-slate-100 leading-none">750</span>
+                            <span class="text-slate-400 text-sm mt-1">מתוך 1,000</span>
+                        </div>
+                    </div>
+                    <p class="text-slate-300 text-sm mt-6 text-center">
+                        עוד <span class="text-primary font-bold">250 נקודות</span>
+                        לקבלת הטבת VIP הבאה
+                    </p>
+                </div>
+                <!-- Promotion Card -->
+                <div class="glass p-8 rounded-xl lg:col-span-2 relative overflow-hidden flex flex-col justify-between">
+                    <div class="absolute inset-0 bg-cover bg-right opacity-30 mix-blend-overlay"
+                        data-alt="Dark aesthetic luxury interior with golden accents"
+                        style="background-image: url('https://lh3.googleusercontent.com/aida-public/AB6AXuBHiAsj4A4jl6sRJap32qjZdajH75CPn-9lXELAOa7dJrylrOTlIsmzfWt5JaeC5mfWf2ojMx538Q-79Iu1B73uzjiJ6-R52A5c4UzMXx0ZWmoOZM7L99dxVD2vckqa_ZSWMbt9i4CvVktQ49G7xkq3a20Scw0GHPdQq4YbEbQJ6D6-s4bHAI2q1gngju1348XauJqCyko8st-akwC4NeIW6ARSbfBy0AcUv2qrlp3z9qWGgT8DvxLIA0KxBeZoI0Bix332ZUf1JH4')">
+                    </div>
+                    <div>
+                        <span
+                            class="bg-primary/20 text-primary text-xs font-bold px-3 py-1 rounded-full uppercase tracking-widest border border-primary/30">מבצע
+                            בלעדי</span>
+                        <h3 class="text-3xl font-bold text-slate-100 mt-4 leading-tight">חליפות בהתאמה אישית<br />ב-20%
+                            הנחה לחברי מועדון</h3>
+                    </div>
+                    <div class="mt-8">
+                        <button
+                            class="bg-white/10 hover:bg-white/20 text-white font-semibold py-3 px-8 rounded-xl backdrop-blur-md transition-all border border-white/10">
+                            גלה עוד
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <!-- Past Orders Section -->
+            <section>
+                <div class="flex justify-between items-center mb-6">
+                    <h3 class="text-2xl font-bold text-slate-100">הזמנות אחרונות</h3>
+                    <a class="text-primary text-sm font-semibold hover:underline" href="#">צפה בכל ההזמנות</a>
+                </div>
+                <div class="grid grid-cols-1 md:grid-cols-2 xl:grid-cols-3 gap-6">
+                    <!-- Order Card 1 -->
+                    <div class="glass rounded-xl overflow-hidden hover:border-primary/40 transition-all flex flex-col">
+                        <div class="p-5 flex justify-between items-start border-b border-primary/10">
+                            <div>
+                                <span class="text-xs text-slate-500 block mb-1">מספר הזמנה #88241</span>
+                                <span class="text-sm font-bold text-slate-200">12 במרץ, 2024</span>
+                            </div>
+                            <span
+                                class="bg-green-500/10 text-green-400 text-xs font-bold px-3 py-1 rounded-full border border-green-500/20">בדרך
+                                אליך</span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col gap-4">
+                            <div class="flex gap-4">
+                                <div class="size-16 rounded-lg bg-slate-800 overflow-hidden flex-shrink-0">
+                                    <img class="w-full h-full object-cover" data-alt="Classic tailored white shirt"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCZmUWCC6jLZj4dE1XY9pMHAskmXyy-ZWSsMnvxehQyVgxuu9hKSBtchuW_FNh8l1hnRvPfWTGEuirfv-1EvaE-WPV3BX5o4EGSUvn-eM1lBP3_sWA1i39t2VcOjQers5giEjKhMnVHTpoa9A999D-y6QP9ITTAW7zAtl6aI5Xc1greXJlenomWmYrx-ulngLvAIUMNfz1ch_oXZS1uZdiypAU6dn3UxawU_OHWGk9DLP65z8NdeJH3LFiU4JBE7BvXmMM8BBv_gA4" />
+                                </div>
+                                <div class="flex flex-col justify-center">
+                                    <p class="text-sm font-semibold text-slate-100">חולצת פשתן מחויטת</p>
+                                    <p class="text-xs text-slate-400">מידה: 42 | צבע: לבן פנינה</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-primary/5 flex justify-between items-center">
+                            <span class="text-sm text-slate-300">סה"כ לתשלום</span>
+                            <span class="text-lg font-bold text-primary">₪450.00</span>
+                        </div>
+                    </div>
+                    <!-- Order Card 2 -->
+                    <div
+                        class="glass rounded-xl overflow-hidden hover:border-primary/40 transition-all flex flex-col opacity-80">
+                        <div class="p-5 flex justify-between items-start border-b border-primary/10">
+                            <div>
+                                <span class="text-xs text-slate-500 block mb-1">מספר הזמנה #87910</span>
+                                <span class="text-sm font-bold text-slate-200">01 במרץ, 2024</span>
+                            </div>
+                            <span
+                                class="bg-slate-700/30 text-slate-400 text-xs font-bold px-3 py-1 rounded-full border border-slate-700/50">הושלם</span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col gap-4">
+                            <div class="flex gap-4">
+                                <div class="size-16 rounded-lg bg-slate-800 overflow-hidden flex-shrink-0">
+                                    <img class="w-full h-full object-cover" data-alt="Leather luxury watch strap"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDyQyzDyWmsfvewnEOdiQuUFQTc5zXw239Yx6P7NV9dygKzDMzdCuG6QaKl7OLB8AqFKAO1nDAGSjilCHkMwh8MuKDosMhN6pN2l-sfz-Zj2sbv7dwYMh-qGP649JGmpU8ISeGRp0t2sqQhHiLGY9z3jNMgRu7cBrHPV-AEdEovyTvzUTP-YFcsS9zVJAIfQ24ofhaCBmDrZOh6tjsU1pCgxVYERTVz4FaoT45LEWz6qtmWtZzOXtyc65GNMmJtAt1yqI1LJxnjdV8" />
+                                </div>
+                                <div class="flex flex-col justify-center">
+                                    <p class="text-sm font-semibold text-slate-100">שעון יד אלגנטי - מהדורה מוגבלת</p>
+                                    <p class="text-xs text-slate-400">רצועת עור איטלקי</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-primary/5 flex justify-between items-center">
+                            <span class="text-sm text-slate-300">סה"כ לתשלום</span>
+                            <span class="text-lg font-bold text-primary">₪2,850.00</span>
+                        </div>
+                    </div>
+                    <!-- Order Card 3 -->
+                    <div
+                        class="glass rounded-xl overflow-hidden hover:border-primary/40 transition-all flex flex-col opacity-80">
+                        <div class="p-5 flex justify-between items-start border-b border-primary/10">
+                            <div>
+                                <span class="text-xs text-slate-500 block mb-1">מספר הזמנה #86552</span>
+                                <span class="text-sm font-bold text-slate-200">14 בפברואר, 2024</span>
+                            </div>
+                            <span
+                                class="bg-slate-700/30 text-slate-400 text-xs font-bold px-3 py-1 rounded-full border border-slate-700/50">הושלם</span>
+                        </div>
+                        <div class="p-5 flex-1 flex flex-col gap-4">
+                            <div class="flex gap-4">
+                                <div class="size-16 rounded-lg bg-slate-800 overflow-hidden flex-shrink-0">
+                                    <img class="w-full h-full object-cover" data-alt="Formal luxury dress shoes"
+                                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuDN1fW6cRJEyYaTFza2E9xzYD0BZAepkwZFXiZbii-i-TtVPUbwt3URBcl6mlgJ8xqCtMMmIwcMEMZDeX9SoJ2G8HqdFE2no403tKZifm4yrj_RHK8iphWvAxSQK3rxWN0i2lAR59zH_pQCelej_IgV5IABDXwY0km98bHlTyltZskZ-WC2m0u_UcQ-eGM_usVWQA6l5muLgddBZ8fWl_8kl1Ov11gzugXIKnrNFGd6ejwg7qKqS532VE2GBUpbz20J2IsyYXIjnWc" />
+                                </div>
+                                <div class="flex flex-col justify-center">
+                                    <p class="text-sm font-semibold text-slate-100">נעלי אוקספורד - חום קפה</p>
+                                    <p class="text-xs text-slate-400">מידה: 44 | עור טבעי</p>
+                                </div>
+                            </div>
+                        </div>
+                        <div class="p-5 bg-primary/5 flex justify-between items-center">
+                            <span class="text-sm text-slate-300">סה"כ לתשלום</span>
+                            <span class="text-lg font-bold text-primary">₪1,120.00</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+            <!-- Referral / Club Membership -->
+            <section
+                class="mt-12 glass p-8 rounded-xl flex items-center justify-between border-dashed border-primary/40">
+                <div class="flex items-center gap-6">
+                    <div class="size-16 rounded-full bg-primary/20 flex items-center justify-center text-primary">
+                        <span class="material-symbols-outlined !text-3xl">share</span>
+                    </div>
+                    <div>
+                        <h4 class="text-xl font-bold text-slate-100">הזמן חבר וקבל 100 נקודות</h4>
+                        <p class="text-slate-400">שתף את הסטייל עם החברים שלך ותהנה מהטבות משותפות.</p>
+                    </div>
+                </div>
+                <button
+                    class="border-2 border-primary text-primary font-bold px-8 py-3 rounded-xl hover:bg-primary hover:text-background-dark transition-all">
+                    שתף קוד אישי
+                </button>
+            </section>
+        </main>
+    </div>
+</body>
+
+</html>

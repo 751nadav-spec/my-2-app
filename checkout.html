@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="he">
+
+<head>
+    <title>קופה</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&amp;family=Frank+Ruhl+Libre:wght@700&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a77d52", // Bronze
+                        "background-light": "#f7f7f6", // Ivory
+                        "background-dark": "#1c1916", // Obsidian
+                    },
+                    fontFamily: {
+                        "display": ["Frank Ruhl Libre", "serif"],
+                        "body": ["Assistant", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Assistant', sans-serif;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Frank Ruhl Libre', serif;
+        }
+
+        .floating-label-group {
+            position: relative;
+        }
+
+        .floating-label-group input:placeholder-shown~label {
+            opacity: 0;
+            transform: translateY(1rem);
+        }
+
+        .floating-label-group label {
+            position: absolute;
+            top: 0.5rem;
+            right: 1rem;
+            transition: all 0.2s;
+            pointer-events: none;
+            font-size: 0.75rem;
+            color: #a77d52;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 min-h-screen">
+    <!-- Minimalist Header -->
+    <header class="w-full py-8 flex justify-center border-b border-primary/10">
+        <div class="flex flex-col items-center gap-2">
+            <a href="index.html" class="flex flex-col items-center gap-2 hover:opacity-80 transition-opacity">
+                <div class="size-10 text-primary">
+                    <svg fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                            fill="currentColor"></path>
+                    </svg>
+                </div>
+                <h1 class="text-xl tracking-widest uppercase">The Gentleman’s Suite</h1>
+            </a>
+        </div>
+    </header>
+    <main class="max-w-6xl mx-auto flex flex-col lg:flex-row gap-0 lg:gap-12 px-4 lg:px-8 py-12">
+        <!-- Right Side: Checkout Form (RTL Start) -->
+        <div class="w-full lg:w-3/5 order-1">
+            <div class="mb-10">
+                <h2 class="text-3xl mb-2">קופה מאובטחת</h2>
+                <p class="text-slate-500 dark:text-slate-400">השלם את הזמנת מוצרי היוקרה שלך</p>
+            </div>
+            <div class="space-y-4">
+                <!-- Shipping Accordion -->
+                <details class="group border-b border-primary/20 pb-4" open="">
+                    <summary class="flex justify-between items-center cursor-pointer list-none py-4">
+                        <h3 class="text-lg flex items-center gap-3">
+                            <span
+                                class="size-6 rounded-full border border-primary text-primary flex items-center justify-center text-xs font-bold">1</span>
+                            פרטי משלוח
+                        </h3>
+                        <span
+                            class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4 mt-4">
+                        <div class="floating-label-group">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                placeholder="שם פרטי" type="text" />
+                            <label>שם פרטי</label>
+                        </div>
+                        <div class="floating-label-group">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                placeholder="שם משפחה" type="text" />
+                            <label>שם משפחה</label>
+                        </div>
+                        <div class="floating-label-group md:col-span-2">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                placeholder="כתובת מגורים" type="text" />
+                            <label>כתובת מגורים</label>
+                        </div>
+                        <div class="floating-label-group">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                placeholder="עיר" type="text" />
+                            <label>עיר</label>
+                        </div>
+                        <div class="floating-label-group">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                placeholder="מיקוד" type="text" />
+                            <label>מיקוד</label>
+                        </div>
+                    </div>
+                </details>
+                <!-- Payment Accordion -->
+                <details class="group border-b border-primary/20 pb-4">
+                    <summary class="flex justify-between items-center cursor-pointer list-none py-4">
+                        <h3 class="text-lg flex items-center gap-3">
+                            <span
+                                class="size-6 rounded-full border border-primary text-primary flex items-center justify-center text-xs font-bold">2</span>
+                            פרטי תשלום
+                        </h3>
+                        <span
+                            class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                    </summary>
+                    <div class="mt-4 space-y-4">
+                        <div class="flex gap-4 mb-6">
+                            <div
+                                class="flex-1 p-4 border border-primary/30 rounded-lg flex items-center justify-center grayscale opacity-60 hover:opacity-100 transition-all cursor-pointer">
+                                <span class="material-symbols-outlined text-2xl">credit_card</span>
+                            </div>
+                            <div
+                                class="flex-1 p-4 border border-primary/10 rounded-lg flex items-center justify-center grayscale opacity-40 hover:opacity-100 transition-all cursor-pointer">
+                                <span class="material-symbols-outlined text-2xl">account_balance_wallet</span>
+                            </div>
+                        </div>
+                        <div class="floating-label-group">
+                            <input
+                                class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                placeholder="מספר כרטיס" type="text" />
+                            <label>מספר כרטיס</label>
+                        </div>
+                        <div class="grid grid-cols-2 gap-4">
+                            <div class="floating-label-group">
+                                <input
+                                    class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                    placeholder="תוקף (MM/YY)" type="text" />
+                                <label>תוקף (MM/YY)</label>
+                            </div>
+                            <div class="floating-label-group">
+                                <input
+                                    class="w-full bg-slate-100 dark:bg-primary/5 border-none rounded-lg p-4 pt-6 focus:ring-1 focus:ring-primary text-sm placeholder:text-slate-400"
+                                    placeholder="CVV" type="text" />
+                                <label>CVV</label>
+                            </div>
+                        </div>
+                    </div>
+                </details>
+            </div>
+            <div class="mt-12 flex flex-col gap-6">
+                <button
+                    class="w-full bg-primary text-white py-5 rounded-lg font-semibold tracking-wide hover:bg-primary/90 transition-colors shadow-lg shadow-primary/20">
+                    בצע תשלום מאובטח — 1,240 ₪
+                </button>
+                <div class="flex justify-center items-center gap-6 opacity-40 grayscale">
+                    <img alt="Visa Icon" data-alt="Grayscale Visa payment logo"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCdoYZkj3gjuNKTC-x3CNMmhVrWCmNulIh0QEbS-DDGs5MlkoZk9MrS880kiN46sB_hDaSE-Mt4oAd9eS05L6WrYcs-sIj4r5MEwMOZhAqOommYrhwFsRfIADt1FeAmCn20e9LhNK3xFzx1b3I1OGuHKbGxDoBSGw7buFUqyadhpXrP55-72Javpd3SVPrdqv30mvW2E_G01y84BMbZmUbeeJa6BUuowyKQBATrWZf-Swmpwx736H-UaBZn14ufOkYaNc6i_aN5QzU" />
+                    <img alt="Mastercard Icon" data-alt="Grayscale Mastercard logo"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJZvVs5yyCCkT__IscFh7Eyv6-pCaWiwVoQMHlygF78jd7nlbqHw4haKEAHBIiQaU9sAeK5lbaYqTrSFsiQGqnPR5EdWD0GwmIAN5fF85Z3ON3DZcaS-xjngwg2EtQS2XY9p7fZfG6p4bFxDB-VchALgCxLOB8U861P8Q80JffVfaV5LtSmkfxzUH3foSYrSJoEPM-ym4xhI9kI3f5IbTl7EA4PNGrVddaNuVFNrVFPY3VCy7Z2BL5Hi1PQIoO49QHZg5-ZpRp0xs" />
+                    <img alt="Apple Pay Icon" data-alt="Grayscale Apple Pay logo"
+                        src="https://lh3.googleusercontent.com/aida-public/AB6AXuCPJfyOhJMUwhKxu7EqIc7OPQXAt6uyoju0VRo3TgOOfWO7f53ZBJF2BBVGXkjRFRs8aEzIGWufH8ch-8tCeUVsh7ZncXr7VMQR2t0VYiqdJK8BWAYiM61yJR-ewOayIiW00p38aQUdYx0N06yLDIeTm7h9FXWLTai8--N2VaxcYDoOO5gJ7TnEtrfUEYE2YyH9EKIqIVmZXIU_W466lVGqZZfuuCLQbVhtfK2FAi1ACyXDzpImNqwANW9oKX2-YPo0b4VCBU0uTB0" />
+                </div>
+            </div>
+        </div>
+        <!-- Left Side: Order Summary (RTL End) -->
+        <div class="w-full lg:w-2/5 order-2 lg:bg-primary/5 rounded-xl p-6 lg:p-8 h-fit">
+            <h3 class="text-xl mb-6">סיכום הזמנה</h3>
+            <div class="space-y-6 mb-8">
+                <!-- Item 1 -->
+                <div class="flex gap-4 items-center">
+                    <div
+                        class="size-20 bg-background-dark/10 dark:bg-white/10 rounded-lg overflow-hidden flex-shrink-0 relative">
+                        <img class="w-full h-full object-cover"
+                            data-alt="Elegant luxury perfume bottle on dark background"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDNGnFbII7Kaflq1FloEV2SFjMOmY-0Fz_WkZDmpPKqJodVMj8tXN0jOgNCUZGvSM3o7-Yj4DgGiRBC12w5-9oRd-eVPsbHut2QUcJT1R-Rv7XbTug2tkT0pPssa2e2qOXx5-XfWf0eRag1YX0zY-Wd3nzlxq5mdKeZdZ9_VcOgw9HkhhHn-utBak-a-qj_ed5OjGUf-lWaZaowtyfqCflxZrXZISVsGbu5bbad2hstfHESRG43tIvgVqCHGC2KA4uGwIaxALTET7U" />
+                        <span
+                            class="absolute -top-2 -right-2 bg-primary text-white text-[10px] size-5 rounded-full flex items-center justify-center">1</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-semibold text-sm">בושם 'Midnight Oud'</p>
+                        <p class="text-xs text-slate-500">100 מ"ל, מהדורה מוגבלת</p>
+                    </div>
+                    <p class="text-sm font-semibold">580 ₪</p>
+                </div>
+                <!-- Item 2 -->
+                <div class="flex gap-4 items-center">
+                    <div
+                        class="size-20 bg-background-dark/10 dark:bg-white/10 rounded-lg overflow-hidden flex-shrink-0 relative">
+                        <img class="w-full h-full object-cover" data-alt="High-end leather wallet detail"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDRu2KtBWcLOuR5xx7YL9jDAdbeq5ZeDW0uhzRQO123uNYIUG8lsaaqM4et0Lh_A5fRUi-UG5K1fv4zmQbdM6Qpvlgk4Ibyh_3QAkhFQK4WjgI_vJOIbz-VLsgH0KWoRCE7XPh6y-jjvJZ75ASMqHBz8JPyPsi2mP6ILHjywtq2BnLvXnK6ylmkbXU8hVd5I8yFHLTVAl_aHTLAOuQ7zSeM9JfOXfUIzpV7f1PFqdlzgYwXYAVYZ2QuHsVATCCeGnPGyhixp_7EFpc" />
+                        <span
+                            class="absolute -top-2 -right-2 bg-primary text-white text-[10px] size-5 rounded-full flex items-center justify-center">1</span>
+                    </div>
+                    <div class="flex-1">
+                        <p class="font-semibold text-sm">ארנק עור נאפה בעבודת יד</p>
+                        <p class="text-xs text-slate-500">צבע שוקולד עמוק</p>
+                    </div>
+                    <p class="text-sm font-semibold">660 ₪</p>
+                </div>
+            </div>
+            <div class="border-t border-primary/10 pt-6 space-y-3 text-sm">
+                <div class="flex justify-between">
+                    <span class="text-slate-500">סיכום ביניים</span>
+                    <span>1,240 ₪</span>
+                </div>
+                <div class="flex justify-between">
+                    <span class="text-slate-500">משלוח אקספרס</span>
+                    <span class="text-primary font-medium">חינם</span>
+                </div>
+                <div class="flex justify-between text-lg font-bold border-t border-primary/10 pt-4 mt-2">
+                    <span>סה"כ לתשלום</span>
+                    <span>1,240 ₪</span>
+                </div>
+            </div>
+            <div class="mt-8 flex items-center gap-2 text-xs text-slate-400 justify-center">
+                <span class="material-symbols-outlined text-sm">lock</span>
+                <span>הצפנת SSL מאובטחת 256-bit</span>
+            </div>
+        </div>
+    </main>
+    <footer class="mt-auto py-8 text-center text-xs text-slate-500 border-t border-primary/5">
+        <div class="flex justify-center gap-6 mb-4">
+            <a class="hover:text-primary transition-colors" href="index.html">תנאי שימוש</a>
+            <a class="hover:text-primary transition-colors" href="index.html">מדיניות פרטיות</a>
+            <a class="hover:text-primary transition-colors" href="contact.html">צור קשר</a>
+        </div>
+        <p>© 2024 The Gentleman’s Suite. כל הזכויות שמורות.</p>
+    </footer>
+</body>
+
+</html>

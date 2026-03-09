@@ -1,0 +1,446 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="he">
+
+<head>
+    <title>The Gentleman’s Suite</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Frank+Ruhl+Libre:wght@300;400;500;700;900&amp;family=Assistant:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a77d52",
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1c1916",
+                    },
+                    fontFamily: {
+                        "display": ["'Frank Ruhl Libre'", "serif"],
+                        "sans": ["Assistant", "sans-serif"]
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        @keyframes marquee {
+            0% {
+                transform: translateX(100%);
+            }
+
+            100% {
+                transform: translateX(-100%);
+            }
+        }
+
+        .animate-marquee {
+            animation: marquee 25s linear infinite;
+        }
+
+        .glass-nav {
+            background: rgba(28, 25, 22, 0.7);
+            backdrop-filter: blur(12px);
+            -webkit-backdrop-filter: blur(12px);
+            border-bottom: 1px solid rgba(167, 125, 82, 0.1);
+        }
+
+        .hotspot-pulse {
+            box-shadow: 0 0 0 0 rgba(167, 125, 82, 0.7);
+            animation: pulse 2s infinite;
+        }
+
+        @keyframes pulse {
+            0% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(167, 125, 82, 0.7);
+            }
+
+            70% {
+                transform: scale(1);
+                box-shadow: 0 0 0 10px rgba(167, 125, 82, 0);
+            }
+
+            100% {
+                transform: scale(0.95);
+                box-shadow: 0 0 0 0 rgba(167, 125, 82, 0);
+            }
+        }
+    </style>
+</head>
+
+<body
+    class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 font-display transition-colors duration-300 font-sans">
+    <!-- Navigation -->
+    <nav class="fixed top-0 left-0 right-0 z-50 glass-nav">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="flex items-center justify-between h-20">
+                <!-- Logo Right (RTL) -->
+                <div class="flex items-center gap-3">
+                    <div class="text-primary">
+                        <svg class="w-8 h-8" fill="currentColor" viewbox="0 0 48 48">
+                            <path
+                                d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z">
+                            </path>
+                        </svg>
+                    </div>
+                    <span class="text-xl font-bold tracking-tight uppercase hidden md:block">The Gentleman’s
+                        Suite</span>
+                </div>
+                <!-- Menu Left (RTL) -->
+                <div class="flex items-center gap-8">
+                    <div class="hidden md:flex items-center gap-10">
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">מורשת</a>
+                        <div class="group relative">
+                            <a class="text-sm font-medium hover:text-primary transition-colors flex items-center gap-1 cursor-pointer"
+                                href="#">קולקציה <span class="material-symbols-outlined text-xs">expand_more</span></a>
+                            <!-- Mega Menu -->
+                            <div
+                                class="absolute top-full -right-48 w-[800px] bg-background-dark/95 backdrop-blur-xl border border-white/5 shadow-2xl rounded-xl p-8 opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300 z-50">
+                                <div class="grid grid-cols-4 gap-8">
+                                    <div class="col-span-1">
+                                        <h4 class="text-primary font-bold mb-4 border-b border-primary/20 pb-2">חייטות
+                                        </h4>
+                                        <ul class="space-y-3 text-sm">
+                                            <li><a class="hover:text-primary transition-colors" href="#">חליפות שלושה
+                                                    חלקים</a></li>
+                                            <li><a class="hover:text-primary transition-colors" href="#">בלייזרים</a>
+                                            </li>
+                                            <li><a class="hover:text-primary transition-colors" href="#">מכנסי
+                                                    חייטות</a></li>
+                                            <li><a class="hover:text-primary transition-colors" href="#">חולצות
+                                                    מעומלנות</a></li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-span-1">
+                                        <h4 class="text-primary font-bold mb-4 border-b border-primary/20 pb-2">יומיום
+                                            יוקרתי</h4>
+                                        <ul class="space-y-3 text-sm">
+                                            <li><a class="hover:text-primary transition-colors" href="#">סריגי קשמיר</a>
+                                            </li>
+                                            <li><a class="hover:text-primary transition-colors" href="#">חולצות פולו</a>
+                                            </li>
+                                            <li><a class="hover:text-primary transition-colors" href="#">מכנסי צ'ינו</a>
+                                            </li>
+                                        </ul>
+                                    </div>
+                                    <div class="col-span-2 grid grid-cols-2 gap-4">
+                                        <div class="relative rounded-lg overflow-hidden aspect-square group/item">
+                                            <img class="w-full h-full object-cover"
+                                                src="https://images.unsplash.com/photo-1594932224010-75f10022467b?auto=format&amp;fit=crop&amp;q=80" />
+                                            <div class="absolute inset-0 bg-black/40 flex items-end p-4">
+                                                <span class="text-xs font-bold uppercase tracking-widest">קולקציית
+                                                    ערב</span>
+                                            </div>
+                                        </div>
+                                        <div class="relative rounded-lg overflow-hidden aspect-square group/item">
+                                            <img class="w-full h-full object-cover"
+                                                src="https://images.unsplash.com/photo-1441995300307-ec25d0c7a62a?auto=format&amp;fit=crop&amp;q=80" />
+                                            <div class="absolute inset-0 bg-black/40 flex items-end p-4">
+                                                <span class="text-xs font-bold uppercase tracking-widest">אביזרי
+                                                    חורף</span>
+                                            </div>
+                                        </div>
+                                    </div>
+                                </div>
+                            </div>
+                        </div>
+                        <a class="text-sm font-medium hover:text-primary transition-colors" href="#">חנות</a>
+                    </div>
+                    <div class="flex items-center gap-4">
+                        <button class="p-2 hover:bg-primary/10 rounded-full transition-colors">
+                            <span class="material-symbols-outlined text-[22px]">search</span>
+                        </button>
+                        <a href="checkout.html"
+                            class="p-2 hover:bg-primary/10 rounded-full transition-colors relative block cursor-pointer">
+                            <span class="material-symbols-outlined text-[22px]">shopping_bag</span>
+                            <span
+                                class="absolute top-1 right-1 w-2 h-2 bg-primary rounded-full border border-background-dark"></span>
+                        </a>
+                        <a href="login.html"
+                            class="p-2 hover:bg-primary/10 rounded-full transition-colors block cursor-pointer">
+                            <span class="material-symbols-outlined text-[22px]">person</span>
+                        </a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- Hero Section -->
+    <section class="relative h-screen w-full flex items-center justify-center overflow-hidden">
+        <div class="absolute inset-0 z-0">
+            <div
+                class="absolute inset-0 bg-gradient-to-t from-background-dark via-transparent to-background-dark/30 z-10">
+            </div>
+            <video autoplay="" class="w-full h-full object-cover" loop="" muted="" playsinline=""
+                poster="https://lh3.googleusercontent.com/aida-public/AB6AXuDdUeCVGofI86uuOyLMMOuYcoClguzmnB_IU2JUdClmbybdtD9NWPRetsJ8m6YxFzvl_AgVEx9VyFMi9_dM_NDNkQiMh5BCMxOfZbnJHDGS31v3PO6yTGzjMyu8GSBqZh7IRApawM7_WygCBesujpXpCA8CRfZ2D-pWIXamBy-dbPZ1IQ204f-6KDjZ-T8GXutGEK4GuQWnSa_5BITOksQzi1CA7IuCD4LlxxnqeMqYjSo-8uLghhEWQTzOmO_HEHQX2tHxiCwfcn8">
+                <source
+                    src="https://player.vimeo.com/external/494252666.sd.mp4?s=7d03254922f5f190ca3a92576b53982e569550e6&amp;profile_id=164&amp;oauth2_token_id=57447761"
+                    type="video/mp4" />
+            </video>
+        </div>
+        <div class="relative z-20 text-center px-6 max-w-4xl mx-auto">
+            <h1 class="text-5xl md:text-7xl lg:text-8xl font-black mb-6 tracking-tight leading-[1.1] font-display">
+                מעוצב לרגעים <br /> של <span class="text-primary italic">נוכחות</span>
+            </h1>
+            <p class="text-lg md:text-xl text-slate-300 mb-10 max-w-2xl mx-auto font-light leading-relaxed">
+                קולקציית Quiet Luxury החדשה - שילוב הרמוני של יוקרה מאופקת, בדים איכותיים וגזרות נצחיות שאינן זקוקות
+                למילים.
+            </p>
+            <div class="flex flex-col sm:flex-row items-center justify-center gap-4">
+                <button
+                    class="w-full sm:w-auto px-10 py-4 bg-primary text-white font-bold rounded-lg hover:bg-primary/90 transition-all transform hover:-translate-y-1 shadow-lg shadow-primary/20">
+                    גלה את הקולקציה
+                </button>
+                <button
+                    class="w-full sm:w-auto px-10 py-4 border border-white/20 hover:bg-white/10 text-white font-bold rounded-lg transition-all">
+                    תיאום פגישת ייעוץ
+                </button>
+            </div>
+        </div>
+        <div class="absolute bottom-10 left-1/2 -translate-x-1/2 z-20 animate-bounce">
+            <span class="material-symbols-outlined text-white/50 text-3xl">keyboard_double_arrow_down</span>
+        </div>
+    </section>
+    <!-- Testimonial Marquee -->
+    <div class="py-12 border-y border-primary/10 bg-primary/5 overflow-hidden whitespace-nowrap relative">
+        <div class="flex gap-20 animate-marquee items-center">
+            <span class="text-2xl font-light italic text-primary/60">"האיכות הכי גבוהה שפגשתי"</span>
+            <span class="text-2xl font-bold uppercase tracking-widest text-primary/40">VOGUE</span>
+            <span class="text-2xl font-light italic text-primary/60">"סטייל אירופאי קלאסי בלב תל אביב"</span>
+            <span class="text-2xl font-bold uppercase tracking-widest text-primary/40">GQ MAGAZINE</span>
+            <span class="text-2xl font-light italic text-primary/60">"חווית קנייה יוצאת דופן"</span>
+            <span class="text-2xl font-bold uppercase tracking-widest text-primary/40">THE TIMES</span>
+            <span class="text-2xl font-light italic text-primary/60">"הגדרה מחדש ליוקרה שקטה"</span>
+            <span class="text-2xl font-bold uppercase tracking-widest text-primary/40">FORBES</span>
+            <!-- Duplicated for loop -->
+            <span class="text-2xl font-light italic text-primary/60">"האיכות הכי גבוהה שפגשתי"</span>
+            <span class="text-2xl font-bold uppercase tracking-widest text-primary/40">VOGUE</span>
+            <span class="text-2xl font-light italic text-primary/60">"סטייל אירופאי קלאסי בלב תל אביב"</span>
+            <span class="text-2xl font-bold uppercase tracking-widest text-primary/40">GQ MAGAZINE</span>
+        </div>
+    </div>
+    <!-- Lookbook Section with Hotspots -->
+    <section class="py-24 px-6 lg:px-12 max-w-7xl mx-auto">
+        <div class="flex flex-col md:flex-row items-end justify-between mb-16 gap-6">
+            <div class="max-w-xl">
+                <span class="text-primary font-bold tracking-widest uppercase text-sm mb-4 block">Lookbook 2024</span>
+                <h2 class="text-4xl md:text-5xl font-bold mb-4 font-display">מבט מקרוב אל הדיוק</h2>
+                <p class="text-slate-400">כל פריט בקולקציה נבחר בקפידה כדי להעניק לך מראה מושלם, מהתפר הראשון ועד הכפתור
+                    האחרון.</p>
+            </div>
+            <a class="group flex items-center gap-2 text-primary font-bold border-b border-primary/30 pb-1" href="#">
+                צפה בכל המראות
+                <span
+                    class="material-symbols-outlined group-hover:translate-x-[-4px] transition-transform">arrow_back</span>
+            </a>
+        </div>
+        <div class="relative rounded-xl overflow-hidden shadow-2xl aspect-[16/9] md:aspect-[21/9]">
+            <img class="w-full h-full object-cover grayscale-[20%] hover:grayscale-0 transition-all duration-700"
+                data-alt="Professional man wearing a high-end tailored suit in a luxury office"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuBEvVTXwr1Rihtme1yor_aiYCfXxl9BIMPIRqtocJW8uIwv13eraG8zBxkHwk5oIAvFkNc2xchpx8e6tisYJ6j9c5yhlm03pnakI88wqT-vr3so-IOOJyVcT0W5gQbkIwKGTQ5ogUaVA18e8tT428s6GSMXMl8SBntGV6Bv2lBwiT02mrqxwmFK2UYbjEnVuIY-GNLUCACPGZ73QAzD0epC3tYuD9Yot78e66eIiYN5inMxwg9AHCnIm0wJV66Y-yvMn3_yIF_BSQg" />
+            <!-- Hotspot 1: Blazer -->
+            <div class="absolute top-[35%] right-[45%] z-20">
+                <div class="relative group">
+                    <div class="w-4 h-4 bg-primary rounded-full hotspot-pulse cursor-pointer"></div>
+                    <div
+                        class="absolute bottom-8 right-0 w-48 bg-background-dark/90 backdrop-blur-md p-4 rounded-lg border border-primary/20 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-hover:translate-y-0">
+                        <p class="text-xs text-primary font-bold mb-1 uppercase tracking-tighter">צמר איטלקי</p>
+                        <h4 class="text-sm font-bold mb-1 font-display">בלייזר Midnight Blue</h4>
+                        <p class="text-xs text-slate-400">₪2,400</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Hotspot 2: Watch -->
+            <div class="absolute top-[70%] right-[32%] z-20">
+                <div class="relative group">
+                    <div class="w-4 h-4 bg-primary rounded-full hotspot-pulse cursor-pointer"></div>
+                    <div
+                        class="absolute bottom-8 right-0 w-48 bg-background-dark/90 backdrop-blur-md p-4 rounded-lg border border-primary/20 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-hover:translate-y-0">
+                        <p class="text-xs text-primary font-bold mb-1 uppercase tracking-tighter">אביזרים</p>
+                        <h4 class="text-sm font-bold mb-1 font-display">שעון Heritage Chrono</h4>
+                        <p class="text-xs text-slate-400">₪1,850</p>
+                    </div>
+                </div>
+            </div>
+            <!-- Hotspot 3: Tie -->
+            <div class="absolute top-[45%] right-[52%] z-20">
+                <div class="relative group">
+                    <div class="w-4 h-4 bg-primary rounded-full hotspot-pulse cursor-pointer"></div>
+                    <div
+                        class="absolute bottom-8 right-0 w-48 bg-background-dark/90 backdrop-blur-md p-4 rounded-lg border border-primary/20 opacity-0 group-hover:opacity-100 transition-all duration-300 translate-y-2 group-hover:translate-y-0">
+                        <p class="text-xs text-primary font-bold mb-1 uppercase tracking-tighter">משי טבעי</p>
+                        <h4 class="text-sm font-bold mb-1 font-display">עניבת פסים יוקרתית</h4>
+                        <p class="text-xs text-slate-400">₪350</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Gallery Categories -->
+    <section class="py-12 bg-background-light dark:bg-[#12100e]">
+        <div class="max-w-7xl mx-auto px-6 lg:px-12">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div class="group cursor-pointer">
+                    <div class="relative aspect-[3/4] overflow-hidden rounded-lg mb-6">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Collection of bespoke Italian leather shoes"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuDTCLJOc6_hdFBE8Nr5-wdkHHhLT0mdn-F2j4CGvff1meiqsuHygF5ep0gf8zgVWSmRvG03DJDPvzmW0xfxbcuUXEwXN0wXaYiFLmeUTadnSpnJ7K4so02O2iHK_biHEyk2PztkE7qyzU_NLsc_q1eqW0lBzfUyM7d-axp-n9e3obmHL3TUAiYlQTe2fjWzhYCgtpk9zhE_cY4aEHNFgbXsE7WrBEzbn0-cio-EpsHY2GVLsx2gbhUMBIxGNxrdwk14LyVN2CFdSXs" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 font-display">נעליים בעבודת יד</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm">איכות איטלקית בכל צעד.</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative aspect-[3/4] overflow-hidden rounded-lg mb-6">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Close up of a luxury watch and shirt cuff"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuCBuY_llnf9cWs4KxY8n81NaZk28CUL5O3Hwxn7yeR9zEbkk_QN-KkFB9PIS-gP7E4DCRs-KIOvTnQGaIZtET_m7HwfHLaAr5Nmp-3hwNzSZ-Bl3NT_wxD4ED782V5q13sjoNmwxk0_575zl6EW-CnZX0vgCpuU1K-uqxP1tGQYd6Ip-0KB4eG-8gyjRMn23HezUhJBhmCqoXfWEUU2OisIfxQLNlrLp3ZnqgkMY7mzY_fhH9JVgtiG1vV9ngcb7renZYJ8TCCTTSU" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 font-display">אביזרי פרימיום</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm">הפרטים הקטנים שעושים את ההבדל.</p>
+                </div>
+                <div class="group cursor-pointer">
+                    <div class="relative aspect-[3/4] overflow-hidden rounded-lg mb-6">
+                        <img class="w-full h-full object-cover transition-transform duration-700 group-hover:scale-110"
+                            data-alt="Modern minimalist aesthetic of tailored trousers"
+                            src="https://lh3.googleusercontent.com/aida-public/AB6AXuAJHWsnOXF2MZwk6vdg5Iq1k12TTLKqSAGWoPFbHAc-q8xLxQRjpL3r97hXcArF8NVs0yRX28o9hut1viNnSNmxi72m7QK41yQblQmqcwZTEhE7IO0Co66BW8v96xhkMgmILljKD6jisAIRuh_J4mo1ZS_NLcrWXmFyaLTO_4jgo4ZIFCP9ppmuTsd3ixbMmECyqD1NvYKZ8xj7S1lk4NZoOlDPVUU67DiPeVLFK2eBedUKbu2AB25s6fxNdc7TaUfwPB_afXsE3Ag" />
+                        <div class="absolute inset-0 bg-black/20 group-hover:bg-black/40 transition-colors"></div>
+                    </div>
+                    <h3 class="text-xl font-bold mb-2 font-display">מכנסי חייטות</h3>
+                    <p class="text-slate-500 dark:text-slate-400 text-sm">גזרה שמותאמת בדיוק עבורך.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <!-- Footer -->
+    <footer class="bg-background-dark text-slate-100 py-20 px-6 border-t border-primary/10">
+        <div class="max-w-7xl mx-auto">
+            <div class="grid grid-cols-1 md:grid-cols-4 gap-12 mb-16">
+                <div class="col-span-1 md:col-span-1">
+                    <div class="flex items-center gap-3 mb-6">
+                        <div class="text-primary">
+                            <svg class="w-8 h-8" fill="currentColor" viewbox="0 0 48 48">
+                                <path
+                                    d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z">
+                                </path>
+                            </svg>
+                        </div>
+                        <span class="text-xl font-bold tracking-tight uppercase">The Gentleman’s Suite</span>
+                    </div>
+                    <p class="text-slate-400 text-sm leading-loose">
+                        בית האופנה Gentleman's Suite הוקם מתוך תשוקה לאיכות בלתי מתפשרת ולמסורת החייטות הקלאסית, המותאמת
+                        לגבר המודרני.
+                    </p>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-primary font-display">ניווט</h4>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a class="hover:text-white transition-colors" href="#">דף הבית</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">קולקציות</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">אביזרים</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">סיפור המותג</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-primary font-display">שירות לקוחות</h4>
+                    <ul class="space-y-4 text-sm text-slate-400">
+                        <li><a class="hover:text-white transition-colors" href="#">משלוחים והחזרות</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">מדריך מידות</a></li>
+                        <li><a class="hover:text-white transition-colors" href="contact.html">צור קשר</a></li>
+                        <li><a class="hover:text-white transition-colors" href="#">שאלות נפוצות</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h4 class="font-bold mb-6 text-primary font-display">הצטרפו למועדון</h4>
+                    <p class="text-xs text-slate-400 mb-4">הירשמו לקבלת עדכונים על קולקציות חדשות ואירועים בלעדיים.</p>
+                    <div class="flex gap-2">
+                        <input
+                            class="bg-white/5 border border-white/10 rounded px-4 py-2 w-full text-sm focus:outline-none focus:border-primary"
+                            placeholder="דואר אלקטרוני" type="email" />
+                        <button class="bg-primary px-4 py-2 rounded text-white font-bold text-sm">הצטרף</button>
+                    </div>
+                </div>
+            </div>
+            <div
+                class="pt-8 border-t border-white/5 flex flex-col md:flex-row justify-between items-center gap-4 text-xs text-slate-500">
+                <p>© 2024 The Gentleman’s Suite. כל הזכויות שמורות.</p>
+                <div class="flex gap-6">
+                    <a class="hover:text-white transition-colors" href="#">תקנון האתר</a>
+                    <a class="hover:text-white transition-colors" href="#">מדיניות פרטיות</a>
+                    <a class="hover:text-white transition-colors" href="#">נגישות</a>
+                </div>
+            </div>
+        </div>
+    </footer>
+    <!-- Cart Drawer (Hidden by default) -->
+    <div class="fixed inset-0 z-[100] invisible" id="cart-drawer">
+        <div class="absolute inset-0 bg-black/60 backdrop-blur-sm transition-opacity opacity-0"></div>
+        <div
+            class="absolute top-0 right-0 h-full w-full max-w-md bg-background-dark border-l border-white/5 shadow-2xl transform translate-x-full transition-transform duration-500 flex flex-col">
+            <div class="p-6 border-b border-white/5 flex items-center justify-between">
+                <h3 class="text-xl font-display font-bold">סל הקניות שלך</h3>
+                <button class="p-2 hover:bg-white/5 rounded-full transition-colors">
+                    <span class="material-symbols-outlined">close</span>
+                </button>
+            </div>
+            <div class="p-6 flex-1 overflow-y-auto space-y-8">
+                <!-- Shipping Progress Bar -->
+                <div class="space-y-2">
+                    <div class="flex justify-between text-xs font-medium">
+                        <span>חסרים לך ₪150 למשלוח חינם</span>
+                        <span>70%</span>
+                    </div>
+                    <div class="h-1.5 w-full bg-white/10 rounded-full overflow-hidden">
+                        <div class="h-full bg-primary w-[70%] transition-all duration-1000"></div>
+                    </div>
+                </div>
+                <!-- Empty State Example -->
+                <div class="text-center py-12">
+                    <p class="text-slate-400 mb-6">הסל שלך עדיין ריק</p>
+                    <button class="px-8 py-3 bg-primary text-white font-bold rounded-lg">המשך בקניות</button>
+                </div>
+                <!-- Upsell Section -->
+                <div class="pt-8 border-t border-white/5">
+                    <h4 class="text-sm font-bold mb-4">השלם את המראה</h4>
+                    <div class="flex gap-4 items-center bg-white/5 p-3 rounded-lg border border-white/5">
+                        <img class="w-16 h-16 object-cover rounded"
+                            src="https://images.unsplash.com/photo-1598033129183-c4f50c7176c8?auto=format&amp;fit=crop&amp;q=80" />
+                        <div class="flex-1">
+                            <p class="text-xs font-bold">חגורת עור קלאסית</p>
+                            <p class="text-xs text-slate-400">₪290</p>
+                        </div>
+                        <button class="p-2 text-primary hover:bg-primary/10 rounded transition-colors">
+                            <span class="material-symbols-outlined">add_shopping_cart</span>
+                        </button>
+                    </div>
+                </div>
+            </div>
+            <div class="p-6 border-t border-white/5 bg-white/[0.02] space-y-4">
+                <div class="flex justify-between font-bold">
+                    <span>סה"כ</span>
+                    <span>₪0</span>
+                </div>
+                <button
+                    class="w-full py-4 bg-primary text-white font-bold rounded-lg uppercase tracking-widest opacity-50 cursor-not-allowed">לתשלום
+                    מאובטח</button>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>

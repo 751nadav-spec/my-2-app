@@ -1,0 +1,253 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="he">
+
+<head>
+    <title>צור קשר</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@200;300;400;500;600;700;800&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a77d52",
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#1c1916",
+                        "neutral-dark": "#2d2a27",
+                        "neutral-light": "#e5e3e1",
+                    },
+                    fontFamily: {
+                        "display": ["Manrope", "sans-serif"]
+                    },
+                    borderRadius: {
+                        "DEFAULT": "0.25rem",
+                        "lg": "0.5rem",
+                        "xl": "0.75rem",
+                        "full": "9999px"
+                    },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Manrope', sans-serif;
+        }
+
+        .material-symbols-outlined {
+            font-variation-settings: 'FILL' 0, 'wght' 300, 'GRAD' 0, 'opsz' 24;
+        }
+    </style>
+</head>
+
+<body class="bg-background-light dark:bg-background-dark text-slate-900 dark:text-slate-100 antialiased">
+    <!-- Main Wrapper -->
+    <div class="relative flex min-h-screen flex-col overflow-x-hidden">
+        <!-- Navigation -->
+        <header
+            class="sticky top-0 z-50 w-full border-b border-primary/10 bg-background-light/80 dark:bg-background-dark/80 backdrop-blur-md">
+            <div class="mx-auto max-w-7xl px-6 lg:px-12 py-4 flex items-center justify-between">
+                <div class="flex items-center gap-6">
+                    <div class="text-primary">
+                        <svg class="w-8 h-8" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                            <path
+                                d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                                fill="currentColor"></path>
+                        </svg>
+                    </div>
+                    <h1 class="text-xl font-extrabold tracking-tight text-slate-900 dark:text-slate-100">The Gentleman’s
+                        Suite</h1>
+                </div>
+                <nav class="hidden md:flex items-center gap-10">
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">חנות</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="index.html">קולקציות</a>
+                    <a class="text-sm font-medium hover:text-primary transition-colors" href="about.html">אודות</a>
+                    <a class="text-sm font-medium text-primary" href="contact.html">צור קשר</a>
+                </nav>
+                <div class="flex items-center gap-4">
+                    <a href="checkout.html"
+                        class="p-2 rounded-lg hover:bg-primary/10 text-slate-700 dark:text-slate-300 block cursor-pointer">
+                        <span class="material-symbols-outlined">shopping_bag</span>
+                    </a>
+                    <a href="login.html"
+                        class="p-2 rounded-lg hover:bg-primary/10 text-slate-700 dark:text-slate-300 block cursor-pointer">
+                        <span class="material-symbols-outlined">person</span>
+                    </a>
+                </div>
+            </div>
+        </header>
+        <!-- Hero Section -->
+        <section class="py-16 px-6 lg:px-12 bg-background-light dark:bg-background-dark border-b border-primary/5">
+            <div class="mx-auto max-w-4xl text-center">
+                <h2 class="text-4xl md:text-5xl font-bold mb-4">שירות לקוחות</h2>
+                <p class="text-slate-600 dark:text-slate-400 text-lg max-w-2xl mx-auto">
+                    חווית הלקוח שלנו עומדת בסטנדרטים של התפירה העלית שלנו. אנחנו כאן כדי להבטיח שכל שלב ברכישה שלך יהיה
+                    מושלם.
+                </p>
+            </div>
+        </section>
+        <!-- Content Grid -->
+        <main class="flex-1 mx-auto max-w-7xl px-6 lg:px-12 py-12 lg:py-20">
+            <div class="grid grid-cols-1 lg:grid-cols-2 gap-16 lg:gap-24">
+                <!-- FAQ Section -->
+                <section>
+                    <div class="mb-10 flex items-center gap-3 text-primary">
+                        <span class="material-symbols-outlined">help</span>
+                        <h3 class="text-2xl font-bold tracking-tight">שאלות נפוצות</h3>
+                    </div>
+                    <div class="space-y-4">
+                        <details class="group bg-neutral-light/30 dark:bg-neutral-dark/30 rounded-xl overflow-hidden"
+                            open="">
+                            <summary class="flex cursor-pointer items-center justify-between p-6 list-none">
+                                <span class="font-semibold text-lg">משלוחים ואספקה</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                                אנו מציעים משלוח אקספרס אישי עד פתח הבית בפריסה ארצית. זמן האספקה הממוצע נע בין 3 ל-5
+                                ימי עסקים. כל משלוח מגיע באריזת הפרימיום של המותג כדי לשמור על איכות הבדים.
+                            </div>
+                        </details>
+                        <details class="group bg-neutral-light/30 dark:bg-neutral-dark/30 rounded-xl overflow-hidden">
+                            <summary class="flex cursor-pointer items-center justify-between p-6 list-none">
+                                <span class="font-semibold text-lg">החזרות והחלפות</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                                ניתן להחזיר או להחליף פריטים בתוך 14 יום מקבלת המשלוח, בתנאי שלא נעשה בהם שימוש והם
+                                באריזתם המקורית. שירות השליחים שלנו יגיע לאסוף את הפריט מביתכם בתיאום מראש.
+                            </div>
+                        </details>
+                        <details class="group bg-neutral-light/30 dark:bg-neutral-dark/30 rounded-xl overflow-hidden">
+                            <summary class="flex cursor-pointer items-center justify-between p-6 list-none">
+                                <span class="font-semibold text-lg">מדריך מידות והתאמה אישית</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                                הגזרות שלנו הן מסוג Slim Fit אירופאי. אנו ממליצים לעיין במדריך המידות המפורט בכל דף
+                                מוצר. במידה ואתה זקוק להתאמה אישית, ניתן לתאם פגישת מדידה בבוטיק שלנו.
+                            </div>
+                        </details>
+                        <details class="group bg-neutral-light/30 dark:bg-neutral-dark/30 rounded-xl overflow-hidden">
+                            <summary class="flex cursor-pointer items-center justify-between p-6 list-none">
+                                <span class="font-semibold text-lg">טיפול במוצרי יוקרה</span>
+                                <span
+                                    class="material-symbols-outlined transition-transform group-open:rotate-180">expand_more</span>
+                            </summary>
+                            <div class="px-6 pb-6 text-slate-600 dark:text-slate-400 leading-relaxed">
+                                החליפות והחולצות שלנו עשויות מצמר איטלקי וכותנה מצרית משובחת. מומלץ על ניקוי יבש בלבד
+                                ואחסון בכיסוי הבד המצורף כדי למנוע קמטים ושחיקה.
+                            </div>
+                        </details>
+                    </div>
+                </section>
+                <!-- Contact Form Section -->
+                <section>
+                    <div class="mb-10 flex items-center gap-3 text-primary">
+                        <span class="material-symbols-outlined">mail</span>
+                        <h3 class="text-2xl font-bold tracking-tight">שלחו לנו הודעה</h3>
+                    </div>
+                    <div
+                        class="bg-white dark:bg-neutral-dark/20 p-8 rounded-xl border border-primary/5 shadow-xl shadow-primary/5">
+                        <form action="#" class="space-y-6">
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-slate-700 dark:text-slate-300">שם
+                                    מלא</label>
+                                <input
+                                    class="w-full bg-background-light dark:bg-background-dark border border-primary/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                                    placeholder="הכנס את שמך" type="text" />
+                            </div>
+                            <div>
+                                <label
+                                    class="block text-sm font-semibold mb-2 text-slate-700 dark:text-slate-300">אימייל</label>
+                                <input
+                                    class="w-full bg-background-light dark:bg-background-dark border border-primary/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all text-left"
+                                    dir="ltr" placeholder="your@email.com" type="email" />
+                            </div>
+                            <div>
+                                <label class="block text-sm font-semibold mb-2 text-slate-700 dark:text-slate-300">נושא
+                                    הפנייה</label>
+                                <select
+                                    class="w-full bg-background-light dark:bg-background-dark border border-primary/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all appearance-none">
+                                    <option>בירור על הזמנה קיימת</option>
+                                    <option>שירות תיקונים ומדידות</option>
+                                    <option>ייעוץ סטיילינג אישי</option>
+                                    <option>אחר</option>
+                                </select>
+                            </div>
+                            <div>
+                                <label
+                                    class="block text-sm font-semibold mb-2 text-slate-700 dark:text-slate-300">הודעה</label>
+                                <textarea
+                                    class="w-full bg-background-light dark:bg-background-dark border border-primary/20 rounded-lg px-4 py-3 focus:ring-2 focus:ring-primary focus:border-transparent outline-none transition-all"
+                                    placeholder="איך נוכל לעזור לך?" rows="4"></textarea>
+                            </div>
+                            <button
+                                class="w-full bg-primary hover:bg-primary/90 text-white font-bold py-4 rounded-lg transition-all shadow-lg shadow-primary/20 flex items-center justify-center gap-2"
+                                type="submit">
+                                <span class="material-symbols-outlined">send</span>
+                                שליחת הודעה
+                            </button>
+                        </form>
+                    </div>
+                    <div class="mt-12 grid grid-cols-2 gap-4">
+                        <div class="p-4 border border-primary/10 rounded-lg text-center">
+                            <span class="material-symbols-outlined text-primary mb-2">call</span>
+                            <p class="text-sm font-bold">התקשרו אלינו</p>
+                            <p class="text-xs text-slate-500">03-123-4567</p>
+                        </div>
+                        <div class="p-4 border border-primary/10 rounded-lg text-center">
+                            <span class="material-symbols-outlined text-primary mb-2">location_on</span>
+                            <p class="text-sm font-bold">הבוטיק שלנו</p>
+                            <p class="text-xs text-slate-500">רוטשילד 42, תל אביב</p>
+                        </div>
+                    </div>
+                </section>
+            </div>
+        </main>
+        <!-- Footer -->
+        <footer class="bg-neutral-light dark:bg-background-dark border-t border-primary/5 py-12">
+            <div class="mx-auto max-w-7xl px-6 lg:px-12 flex flex-col md:flex-row justify-between items-center gap-8">
+                <div class="flex items-center gap-4 text-primary opacity-80">
+                    <svg class="w-6 h-6" fill="none" viewbox="0 0 48 48" xmlns="http://www.w3.org/2000/svg">
+                        <path
+                            d="M36.7273 44C33.9891 44 31.6043 39.8386 30.3636 33.69C29.123 39.8386 26.7382 44 24 44C21.2618 44 18.877 39.8386 17.6364 33.69C16.3957 39.8386 14.0109 44 11.2727 44C7.25611 44 4 35.0457 4 24C4 12.9543 7.25611 4 11.2727 4C14.0109 4 16.3957 8.16144 17.6364 14.31C18.877 8.16144 21.2618 4 24 4C26.7382 4 29.123 8.16144 30.3636 14.31C31.6043 8.16144 33.9891 4 36.7273 4C40.7439 4 44 12.9543 44 24C44 35.0457 40.7439 44 36.7273 44Z"
+                            fill="currentColor"></path>
+                    </svg>
+                    <span class="text-sm font-bold">The Gentleman’s Suite © 2024</span>
+                </div>
+                <div class="flex gap-6 text-sm font-medium text-slate-500">
+                    <a class="hover:text-primary transition-colors" href="#">תקנון</a>
+                    <a class="hover:text-primary transition-colors" href="#">פרטיות</a>
+                    <a class="hover:text-primary transition-colors" href="#">ביטול עסקה</a>
+                </div>
+            </div>
+        </footer>
+        <!-- Floating WhatsApp Button -->
+        <a class="fixed bottom-8 right-8 z-[100] flex items-center gap-3 bg-[#25D366] text-white px-6 py-4 rounded-full shadow-2xl hover:scale-105 transition-transform duration-300"
+            href="https://wa.me/972500000000" target="_blank">
+            <span class="font-bold text-sm">דבר עם סטייליסט אישי</span>
+            <svg class="w-6 h-6" fill="currentColor" viewbox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+                <path
+                    d="M17.472 14.382c-.297-.149-1.758-.867-2.03-.967-.273-.099-.471-.148-.67.15-.197.297-.767.966-.94 1.164-.173.199-.347.223-.644.075-.297-.15-1.255-.463-2.39-1.475-.883-.788-1.48-1.761-1.653-2.059-.173-.297-.018-.458.13-.606.134-.133.298-.347.446-.52.149-.174.198-.298.298-.497.099-.198.05-.371-.025-.52-.075-.149-.669-1.612-.916-2.207-.242-.579-.487-.5-.669-.51-.173-.008-.371-.01-.57-.01-.198 0-.52.074-.792.372-.272.297-1.04 1.016-1.04 2.479 0 1.462 1.065 2.875 1.213 3.074.149.198 2.096 3.2 5.077 4.487.709.306 1.262.489 1.694.625.712.227 1.36.195 1.871.118.571-.085 1.758-.719 2.006-1.413.248-.694.248-1.289.173-1.413-.074-.124-.272-.198-.57-.347m-5.421 7.403h-.004a9.87 9.87 0 01-5.031-1.378l-.361-.214-3.741.982.998-3.648-.235-.374a9.86 9.86 0 01-1.51-5.26c.001-5.45 4.436-9.884 9.888-9.884 2.64 0 5.122 1.03 6.988 2.898a9.825 9.825 0 012.893 6.994c-.003 5.45-4.437 9.884-9.885 9.884m8.413-18.297A11.815 11.815 0 0012.05 0C5.495 0 .16 5.335.157 11.892c0 2.096.547 4.142 1.588 5.945L.057 24l6.305-1.654a11.882 11.882 0 005.683 1.448h.005c6.554 0 11.89-5.335 11.893-11.893a11.821 11.821 0 00-3.48-8.413Z">
+                </path>
+            </svg>
+        </a>
+    </div>
+</body>
+
+</html>

@@ -1,0 +1,146 @@
+<!DOCTYPE html>
+
+<html class="dark" dir="rtl" lang="he">
+
+<head>
+    <meta charset="utf-8" />
+    <meta content="width=device-width, initial-scale=1.0" name="viewport" />
+    <title>The Gentleman’s Suite | התחברות</title>
+    <link rel="icon" type="image/svg+xml" href="icon.svg" />
+    <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Assistant:wght@300;400;600&amp;family=Frank+Ruhl+Libre:wght@700;900&amp;family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <link
+        href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=swap"
+        rel="stylesheet" />
+    <script id="tailwind-config">
+        tailwind.config = {
+            darkMode: "class",
+            theme: {
+                extend: {
+                    colors: {
+                        "primary": "#a77d52",
+                        "background-light": "#f7f7f6",
+                        "background-dark": "#121110",
+                        "obsidian": "#0a0a09",
+                    },
+                    fontFamily: {
+                        "display": ["Frank Ruhl Libre", "serif"],
+                        "sans": ["Assistant", "sans-serif"],
+                    },
+                    borderRadius: { "DEFAULT": "0.25rem", "lg": "0.5rem", "xl": "0.75rem", "full": "9999px" },
+                },
+            },
+        }
+    </script>
+    <style>
+        body {
+            font-family: 'Assistant', sans-serif;
+            background-color: #0a0a09;
+        }
+
+        h1,
+        h2,
+        h3 {
+            font-family: 'Frank Ruhl Libre', serif;
+        }
+
+        .glass-panel {
+            background: rgba(28, 25, 22, 0.7);
+            backdrop-filter: blur(12px);
+            border: 1px solid rgba(167, 125, 82, 0.1);
+        }
+
+        .bronze-glow:hover {
+            box-shadow: 0 0 20px rgba(167, 125, 82, 0.4);
+            transition: all 0.3s ease;
+        }
+    </style>
+</head>
+
+<body class="bg-background-dark text-slate-100 min-h-screen overflow-hidden">
+    <div class="flex h-screen w-full">
+        <!-- Left Side: Cinematic Image (Desktop) -->
+        <div class="hidden lg:block lg:w-1/2 relative overflow-hidden">
+            <div class="absolute inset-0 bg-gradient-to-l from-background-dark to-transparent z-10"></div>
+            <div class="absolute inset-0 bg-black/30 z-0"></div>
+            <img alt="Man in a luxury tailored suit" class="h-full w-full object-cover"
+                data-alt="Close up of a man wearing a high-end tailored dark suit and watch"
+                src="https://lh3.googleusercontent.com/aida-public/AB6AXuANN8E8V5x5iJiOUvZIqePHThSoQ823Ihfqq7OLuQSWbL_KA8k7q36aHM0N4ijLIiS860eNlIe0Z32T3HjeTD7LiGKVR5EJKyTj4NIezij6pnIBL6Fk0S9ZS5N3e386UzpwwTdJTy10NAI1pyFJkk9SG6NkgaT1LKJADJIBxk3ukJEHaP04DYs97KiFZxnTwjilE63olZjw-Ia3D0wg0S0bbaWAHi6qr-JMTUE_OdiyNKllDo3JPPL4JwD2XrbtsEDVuXjG7JO1688" />
+            <div class="absolute bottom-12 right-12 z-20 max-w-md">
+                <h2 class="text-4xl font-black text-white mb-4 leading-tight">היוקרה השקטה <br />מחכה לך בפנים.</h2>
+                <p class="text-slate-300 text-lg font-light">הצטרפו לקהילה סגורה של ג'נטלמנים המעריכים איכות ללא פשרות,
+                    סגנון נצחי וחוויות ייחודיות.</p>
+            </div>
+        </div>
+        <!-- Right Side: Login Form -->
+        <div class="w-full lg:w-1/2 flex flex-col items-center justify-center p-8 bg-obsidian relative">
+            <!-- Logo Section -->
+            <a href="index.html" class="absolute top-10 flex items-center gap-3 hover:opacity-80 transition-opacity">
+                <div class="text-primary">
+                    <span class="material-symbols-outlined text-4xl">rebase_edit</span>
+                </div>
+                <h1 class="text-2xl font-bold tracking-widest uppercase text-white">The Gentleman’s Suite</h1>
+            </a>
+            <div class="w-full max-w-md glass-panel p-10 rounded-xl">
+                <div class="mb-10 text-center">
+                    <h2 class="text-3xl font-bold text-white mb-2">ברוך השב</h2>
+                    <p class="text-slate-400">הכנס את הפרטים שלך כדי להמשיך לסוויטה</p>
+                </div>
+                <form action="dashboard.html" class="space-y-6">
+                    <div class="space-y-2">
+                        <label class="block text-sm font-medium text-slate-300 mr-1">כתובת אימייל</label>
+                        <div class="relative">
+                            <span
+                                class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 text-lg">mail</span>
+                            <input
+                                class="w-full bg-background-dark/50 border border-slate-800 focus:border-primary focus:ring-1 focus:ring-primary rounded-lg py-3 pr-12 pl-4 text-white placeholder-slate-600 transition-all outline-none"
+                                placeholder="name@example.co.il" type="email" value="751nadav@gmail.com" />
+                        </div>
+                    </div>
+                    <div class="space-y-2">
+                        <div class="flex justify-between items-center mb-1">
+                            <label class="block text-sm font-medium text-slate-300 mr-1">סיסמה</label>
+                            <a class="text-xs text-primary hover:underline" href="#">שכחת סיסמה?</a>
+                        </div>
+                        <div class="relative">
+                            <span
+                                class="material-symbols-outlined absolute right-4 top-1/2 -translate-y-1/2 text-slate-500 text-lg">lock</span>
+                            <input
+                                class="w-full bg-background-dark/50 border border-slate-800 focus:border-primary focus:ring-1 focus:ring-primary rounded-lg py-3 pr-12 pl-4 text-white placeholder-slate-600 transition-all outline-none"
+                                placeholder="••••••••" type="password" value="123456" />
+                        </div>
+                    </div>
+                    <div class="flex items-center gap-2 py-2">
+                        <input
+                            class="rounded border-slate-800 bg-background-dark text-primary focus:ring-offset-background-dark focus:ring-primary"
+                            id="remember" type="checkbox" />
+                        <label class="text-sm text-slate-400" for="remember">זכור אותי במכשיר זה</label>
+                    </div>
+                    <button
+                        class="w-full bg-primary text-white font-bold py-4 rounded-lg bronze-glow transition-all flex items-center justify-center gap-2"
+                        type="submit">
+                        <span>התחברות לסוויטה</span>
+                        <span class="material-symbols-outlined">login</span>
+                    </button>
+                </form>
+                <div class="mt-8 pt-8 border-t border-slate-800/50 flex flex-col items-center gap-4">
+                    <p class="text-slate-400 text-sm">עדיין לא חבר במועדון?</p>
+                    <button
+                        class="w-full py-3 px-6 border border-primary/40 text-primary rounded-lg hover:bg-primary/10 transition-colors font-semibold text-sm">
+                        הצטרף למועדון הפרטי (Join the Private Club)
+                    </button>
+                </div>
+            </div>
+            <!-- Footer Links -->
+            <div class="absolute bottom-8 flex gap-6 text-xs text-slate-500 font-light">
+                <a class="hover:text-primary transition-colors" href="index.html">תנאי שימוש</a>
+                <a class="hover:text-primary transition-colors" href="index.html">מדיניות פרטיות</a>
+                <a class="hover:text-primary transition-colors" href="contact.html">צור קשר</a>
+            </div>
+        </div>
+    </div>
+</body>
+
+</html>
